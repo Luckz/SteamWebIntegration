@@ -692,7 +692,7 @@ function init() {
         'dlcColor':                      '#a655b2',
         'dlcIcon':                       '&#8681;',
         'dlcRefreshInterval':            1440,
-        'dynamicContent':                'observe',
+        'dynamicContent':                'disabled',
         'followedColor':                 '#f7dc6f',
         'followedIcon':                  '&#9733;',
         'iconsBold':                     false,
