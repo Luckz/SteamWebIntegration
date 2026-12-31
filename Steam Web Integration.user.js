@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Steam Web Integration
+// @name         (🔔)Steam Web Integration EXPERIMENTAL
 // @namespace    Royalgamer06
-// @version      1.12.4
+// @version      1.12.4-exp.1
 // @description  Check every web page for game, dlc and package links to the steam store and mark using icons whether it's owned, unowned, wishlisted, ignored (not interested), DLC, removed/delisted (decommissioned), has low confidence metric, has cards, or is bundled.
 // @author       Revadike
 // @contributor  Barter.vg
@@ -31,8 +31,8 @@
 // @require      https://cdn.jsdelivr.net/gh/kapetan/jquery-observe@2.0.3/jquery-observe.js
 // @run-at       document-start
 // @noframes
-// @updateURL    https://github.com/Revadike/SteamWebIntegration/raw/userscript/Steam%20Web%20Integration.user.js
-// @downloadURL  https://github.com/Revadike/SteamWebIntegration/raw/userscript/Steam%20Web%20Integration.user.js
+// @updateURL    https://github.com/Luckz/SteamWebIntegration/raw/experimental/Steam%20Web%20Integration.user.js
+// @downloadURL  https://github.com/Luckz/SteamWebIntegration/raw/experimental/Steam%20Web%20Integration.user.js
 // ==/UserScript==
 
 // ==Code==
