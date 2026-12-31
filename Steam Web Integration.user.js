@@ -599,10 +599,6 @@ function integrate(userdata, decommissioned, cards, bundles, limited, dlc, lastC
         GM_registerMenuCommand('Clear all', clearSWI);
         GM_registerMenuCommand('Clear and run (reload)', reloadSWI);
 
-        unsafeWindow.doSWI = doSWI;
-        unsafeWindow.clearSWI = clearSWI;
-        unsafeWindow.reloadSWI = reloadSWI;
-
         if (settings.dynamicContent === 'disabled') {
             return;
         }
