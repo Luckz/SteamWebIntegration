@@ -35,8 +35,7 @@
 // ==/UserScript==
 
 // ==Code==
-// eslint-disable-next-line
-this.$ = this.jQuery = jQuery.noConflict(true);
+const $ = jQuery.noConflict(true);
 let settings;
 let boxNode;
 const APP_ID_REGEX = /\/a(?:pps?)?\/([0-9]+)/;
