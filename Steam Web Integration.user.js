@@ -43,11 +43,13 @@ const APP_ID_REGEX = /\/a(?:pps?)?\/([0-9]+)/;
 const SUB_ID_REGEX = /sub\/([0-9]+)/;
 
 function factoryReset() {
-    if (unsafeWindow.confirm('Are you sure you want to reset all settings and cached data?')) {
+    // eslint-disable-next-line no-alert
+    if (window.confirm('Are you sure you want to reset all settings and cached data?')) {
         const keys = GM_listValues();
         keys.forEach((key) => GM_deleteValue(key));
         console.log('[Steam Web Integration] Factory reset completed!');
-        unsafeWindow.alert('Factory reset completed!');
+        // eslint-disable-next-line no-alert
+        window.alert('Factory reset completed!');
     }
 }
 
@@ -748,13 +750,13 @@ function init() {
         }
     `;
 
-    if (unsafeWindow.location.href.startsWith(settingsUrl)) {
+    if (window.location.href.startsWith(settingsUrl)) {
         unsafeWindow.onChange = onChange;
         unsafeWindow.scriptInfo = GM_info.script;
         unsafeWindow.settings = settings;
         $(document).ready(displaySettings);
     } else {
-        const matchUrl = settings.blackList.split('\n').find((url) => unsafeWindow.location.href.includes(url.trim()));
+        const matchUrl = settings.blackList.split('\n').find((url) => window.location.href.includes(url.trim()));
         if ((settings.whiteListMode && matchUrl) || (!settings.whiteListMode && !matchUrl)) {
             boxNode = createBoxNode();
             GM_addStyle(stylesheet);
@@ -763,7 +765,7 @@ function init() {
     }
 
     // Open the setup page on any web page.
-    GM_registerMenuCommand('Change settings', () => unsafeWindow.open(settingsUrl, '_blank'));
+    GM_registerMenuCommand('Change settings', () => GM_openInTab(settingsUrl, false));
 
     // Factory reset on any web page.
     GM_registerMenuCommand('Factory reset', factoryReset);
